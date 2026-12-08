@@ -1,0 +1,37 @@
+{
+  "stats": {
+    "cards": 47,
+    "choices": 109,
+    "user_inputs": 545,
+    "matches": 436,
+    "no_match": 109,
+    "in_domain_negatives": 47,
+    "candidate_pairs": 1445,
+    "contexts": 1011,
+    "routes": 1980,
+    "route_status_counts": {
+      "decision": 571,
+      "dynamic_boundary": 983,
+      "no_static_successor": 36,
+      "return_boundary": 390
+    },
+    "route_choices_limited": 18,
+    "static_reachable_cards": 30,
+    "split_groups": 42,
+    "empty_shared_context_cards": 1,
+    "source_dialogue_lines": 24033,
+    "files_checked": 13,
+    "resolved_routes": 571,
+    "unresolved_routes": 1409
+  },
+  "checks": {
+    "all_graph_source_lines_verbatim": true,
+    "all_contexts_and_routes_verbatim": true,
+    "all_author_choices_verbatim": true,
+    "4_plus_1_each": true,
+    "unique_input_ids": true,
+    "unique_inputs_within_card": true,
+    "all_context_ids_resolve": true
+  },
+  "limitations": "Static partial graph, dynamic boundaries unresolved; no verified terminal cards or runtime state. Shared suffix is not necessarily a full entrance path."
+}

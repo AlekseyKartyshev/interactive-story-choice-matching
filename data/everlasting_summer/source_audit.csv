@@ -1,0 +1,14 @@
+﻿source_file,uploaded_file,source_lines,menu_count,author_choices,show_map_count,sha256
+prologue.rpy,prologue.rpy.txt,332,1,2,0,8bae169d3cf8109ec329692cb9f1af53baa7f567e1530fd4aafd8bef30cf6785
+day1.rpy,day1.rpy.txt,1423,5,10,0,8296d03b8838be60a90484f281fa20716564c69e156dc336a0e04365030ef8ef
+day2.rpy,day2.rpy.txt,2788,7,20,2,ffc7ebc0223ce5ac96f17fabb46a33ee1734f68e5d9e79f45336740488f6d869
+day3.rpy,day3.rpy.txt,4075,8,17,0,5e8e8338d1b91b18c8b4c7ff1ef34e47d791eb30a6eaaf0471819620bdf700c2
+day4.rpy,day4.rpy.txt,6437,11,25,1,eb0baa0416a1da751fa1584d05ba26d2e28a0fbd861caf2da56a7f68944ae55a
+day5.rpy,day5.rpy.txt,4232,7,15,2,b1585d7707ea07f4cf62287131e7c8e5d002e16a755165ef40a38ef92dc5d5ea
+day6.rpy,day6.rpy.txt,4727,4,8,1,e4b17384dfdcd23169337cdb928dec0ab37deaae064c064938eb12c72192bbeb
+day7.rpy,day7.rpy.txt,4289,2,4,0,fd0cf2b530ce27b668b7577fbdb251b640de7218692f86f8828279f68dc2e5cc
+endings.rpy,endings.rpy.txt,1041,0,0,0,adae2dd932c449ec92d18ea62982955b41fb9b1e9a267d33063646ebb6ad1b79
+epilogue.rpy,epilogue.rpy.txt,1783,0,0,0,aad64301e9f145aa12c8203d37ba50befacf3df6230f7a29efba75b73e9d4739
+epilogue_mi.rpy,epilogue_mi.rpy.txt,3612,0,0,0,4eb952e586a7ae56ba97356ac595f2f490f3ac3a779b6dfdc0ec2a48514f1c46
+epilogue_uv.rpy,epilogue_uv.rpy.txt,3514,2,8,0,1e84ea1f8871621395c8a363ece77ae4e38b7638865b59de88aa681aca7fc537
+zhenya.rpy,zhenya.rpy.txt,2692,0,0,0,1d9c5233312072e3baf76255dbac074de1feabc1535a1358424ddab08838e953
